@@ -36,7 +36,6 @@ def find_duplicates(directory):
 
     print(f"\nSearching for duplicates in: {root}\n")
 
-    # Stage 1: Group files by size
     for current, dirs, files in os.walk(
         root,
         onerror=handle_error
@@ -54,7 +53,6 @@ def find_duplicates(directory):
             except OSError:
                 errors += 1
 
-    # Stage 2: Hash files with matching sizes
     candidates = [
         (size, paths)
         for size, paths in size_groups.items()
@@ -71,7 +69,6 @@ def find_duplicates(directory):
             except OSError:
                 errors += 1
 
-    # Stage 3: Keep groups containing actual duplicates
     duplicate_groups = []
 
     for (size, file_hash), paths in hash_groups.items():
