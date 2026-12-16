@@ -27,7 +27,7 @@ No external Python packags required.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Iv4e12/FileSweep
 cd FileSweep
 ```
 
@@ -91,7 +91,3 @@ FileSweep/
     └── cleanup.py
 
 ```
-
-## License
-
-MIT License
