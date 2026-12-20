@@ -1,58 +1,15 @@
+Installing the prebuilt Linux binary
 
-# Installing FileSweep
+1. Open the "FileSweep Releases" (https://github.com/Iv4e12/FileSweep/releases) page.
+2. Download "FileSweep-Linux-x86_64.zip".
+3. Extract the ZIP archive.
+4. Open a terminal in the extracted folder.
+5. Make the executable runnable:
 
-## Requirements
+chmod +x filesweep
 
-- Linux
-- Python 3
-- Git
-- `gio` (for the Trash feature)
+6. Run FileSweep:
 
-No external Python packages are required.
+./filesweep --help
 
-## 1. Clone the repository
-
-```bash
-git clone (https://github.com/Iv4e12/FileSweep)
-```
-
-## 2. Enter the project directory
-
-```bash
-cd FileSweep
-```
-
-## 3. Check Python
-
-```bash
-python3 --version
-```
-
-## 4. Run FileSweep
-
-```bash
-python3 main.py --help
-```
-
-## 5. Optional: Check the installation
-
-```bash
-python3 -m py_compile main.py filesweep/*.py
-```
-
-If the command finishes without errors, the Python files compile successfully.
-
-## Troubleshooting
-
-### Python is not installed
-
-Install Python 3 using your Linux distribution's package manager.
-
-### The Trash feature does not work
-
-Make sure `gio` is installed and available in your PATH.
-
-### Permission errors
-
-Some directories require additiona
-l permissions to scan.
+Note: This binary is built for Linux x86_64.
