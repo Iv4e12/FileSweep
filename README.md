@@ -22,6 +22,12 @@ FileSweep helps you understand your storage, find duplicate files, analyze file 
 
 No external Python packags required.
 
+## Download
+
+Download the latest prebuilt Linux executable from the "GitHub Releases" (https://github.com/Iv4e12/FileSweep/releases) page.
+
+For installation instructions, see "INSTALLING.md" (INSTALLING.md).
+
 ## Installation
 
 Clone the repository:
